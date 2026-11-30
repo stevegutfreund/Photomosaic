@@ -3,7 +3,7 @@
 /**
  * server.js — Web UI server for the photomosaic generator
  * Listens on http://127.0.0.1:5006 only (see dashboard/start-all.ps1).
- * Behind the login gateway it lives under /photomosaic/, so the page uses
+ * Behind the dashboard server it lives under /photomosaic/, so the page uses
  * relative URLs throughout.
  *
  * Endpoints:
@@ -14,7 +14,7 @@
  *   GET    /api/target/:id          → an uploaded target image
  *   POST   /api/preview             → grid/output size for the current settings, no rendering
  *   POST   /api/generate            → starts a job, returns { jobId }
- *   GET    /api/job/:jobId          → job progress (polled; the gateway can't stream)
+ *   GET    /api/job/:jobId          → job progress (polled; the dashboard proxy can't stream)
  *   GET    /api/mosaics             → finished mosaics, newest first
  *   GET    /api/mosaics/:file/image?w=480|1600 → cached downscaled preview
  *   DELETE /api/mosaics/:file       → delete a mosaic

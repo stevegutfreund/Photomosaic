@@ -1,6 +1,6 @@
 "use strict";
 
-// All URLs are relative: through the login gateway this page lives under
+// All URLs are relative: through the dashboard server this page lives under
 // /photomosaic/, directly it's at http://localhost:5006/.
 
 const $ = (id) => document.getElementById(id);
